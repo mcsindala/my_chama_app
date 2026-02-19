@@ -1,0 +1,522 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    background-color: #f6f6f6;
+}
+
+.main-dashboard {
+    padding: 2em;
+    margin-left: 280px;
+}
+
+.main-dashboard .top {
+    padding: 0 0 2em 1em;
+}
+.main-dashboard .top h1 {
+    font-size: 2em;
+}
+.main-dashboard .top p {
+    padding: 5px 0;
+    color: #555;
+    font-size: 1.4em;
+}
+
+.transactions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.transactions .card {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 10px;
+    padding: 15px;
+    border: 1px solid rgb(203, 203, 203);
+    border-radius: 10px;
+    background-color: #fff;
+    transition: all .1s ease;
+}
+
+.card .head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1em;
+    border-bottom: 1px solid rgb(225, 225, 225);
+    padding: 0 0 10px 0;
+}
+
+.card h2 {
+    font-size: 1.1em;
+    color: #585858;
+}
+
+.card h3 {
+    font-size: 1.5em;
+    color: #000000;
+}
+
+.card p {
+    font-size: .9em;
+    color: #666;
+}
+.card .icon {
+    width: fit-content;
+    display: grid;
+    align-content: center;
+    padding: 10px;
+    background-color: rgba(107, 157, 233, 0.204);
+    border-radius: 10px;
+}
+
+.card:first-child .icon {
+    background-color: rgba(74, 248, 88, 0.307);
+}
+.card:nth-child(3) .icon {
+    background-color: rgba(255, 176, 16, .2);
+}
+
+.card img {
+    width: 35px;
+    height: 35px;
+}
+
+.card:hover {
+    box-shadow: 3px 3px 15px #6d6d6d;
+    color: #fff;
+}
+
+main {
+    display: flex;
+    align-items: start;
+    gap: 2em;
+    padding: 2em 0;
+}
+
+main .contributions {
+    border: 2px solid silver;
+    border-radius: 10px;
+    padding: 1.5em 1.2em;
+    background-color: #fff;
+    /* margin: 2em 0; */
+    flex-grow: 1;
+    border: 1px solid rgba(203, 203, 203, .6);
+    box-shadow: 0 0 10px rgba(43, 116, 225, 0.2);
+}
+main ul {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contributions .header {
+    padding: 0 0 1.3em 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.contributions .header h1 {
+    font-size: 1.2em;
+    color: #444;
+}
+.contributions .header p {
+    font-size: 1em;
+    color: #666;
+}
+
+.contributions ul li {
+    border: 1px solid silver;
+    border-radius: 8px;
+    /* background-color: silver; */
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.contributions ul li .name {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    /* border: 1px solid; */
+}
+.contributions ul li h2 {
+    font-size: 1.1em;
+    color: #555;
+}
+.contributions ul li p {
+    font-size: 1em;
+    color: #787878;
+}
+
+main .main li .icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    padding: 10px;
+    background-color: rgba(141, 186, 254, 0.3);
+    border-radius: 50%;
+}
+
+main .main img {
+    width: 25px;
+    height: 25px;
+    margin-right: 0;
+}
+
+main .actions {
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+    width: 35%;
+}
+
+.actions .quick-actions {
+    background-color: #fff;
+    padding: 1em;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    border: 1px solid rgba(203, 203, 203, .6);
+    box-shadow: 0 0 10px rgba(43, 116, 225, 0.2);
+    border-radius: 10px;
+}
+.actions .quick-actions h2 {
+    font-size: 1.2em;
+    padding: 10px 0;
+}
+.actions .quick-actions button {
+    width: 100%;
+    padding: 12px;
+    text-align: center;
+    border: 1px solid silver;
+    border-radius: 7px;
+    color: #303030;
+    font-size: 1em;
+    margin: 12px 0;
+    cursor: pointer;
+    transition: all .2s ease;
+}
+
+.actions .quick-actions button:hover {
+    background-color: rgba(192, 192, 192, .7);
+}
+.actions .quick-actions button:active {
+    background-color: rgb(178, 178, 178);
+}
+
+.actions .quick-actions button.loan-btn {
+    width: 100%;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #2978ef;
+    border: none;
+    border-radius: 7px;
+    color: #fff;
+    font-size: 1em;
+    transition: all .2s ease;
+}
+
+.actions .quick-actions button.loan-btn:hover {
+    background-color: #175bc2;
+}
+.actions .quick-actions button.loan-btn:active {
+    background-color: #0c3a80;
+}
+
+button.loan-btn img {
+    width: 25px;
+    height: 25px;
+    margin-right: 10px;
+}
+.actions .upcoming-envents {
+    background-color: #fff;
+    padding: 1em;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    border: 1px solid rgba(203, 203, 203, .6);
+    box-shadow: 0 0 10px rgba(43, 116, 225, 0.2);
+    border-radius: 10px;
+}
+
+.actions .upcoming-envents .heading {
+    padding: 5px 0 1.2em 0;
+}
+
+.actions .upcoming-envents .heading h2 {
+    font-size: 1.2em;
+}
+
+.actions .upcoming-envents ul {
+    width: 100%;
+}
+
+.actions .upcoming-envents ul li {
+    list-style: none;
+    border: 1px solid silver;
+    border-radius: 8px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    gap: 1em;
+}
+
+.upcoming-envents li .icon {
+    width: fit-content;
+    display: grid;
+    align-content: center;
+    padding: 10px;
+    background-color: rgba(189, 212, 247, 0.4);
+    border-radius: 50px; 
+}
+.upcoming-envents li .icon img {
+    width: 25px;
+    height: 25px;
+    margin: 0;
+}
+
+.upcoming-envents .info h3 {
+    color: #444;
+    font-size: 1em;
+}
+.upcoming-envents .info p {
+    font-size: .9em;
+    color: #787878;
+}
+
+
+
+
+
+/* Contribution Form Modal Styles*/
+
+
+
+
+
+/* .contributionModal {
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1em 1em 1.3em 1em;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(35, 73, 130, .4);
+    z-index: 1000;
+    transform: scale(.85);
+    opacity: 0;
+    pointer-events: none;
+    transition: transform .25s ease-out, opacity .25s ease-out;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(.85);
+}
+
+.contributionModal.show {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.contributionModal .header {
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.contributionModal .header .icon {
+    display: grid;
+    align-content: center;
+    cursor: pointer;
+    transition: all .1s ease;
+    padding: 10px;
+    border-radius: 4px;
+    transition: all .1s ease;
+}
+
+.contributionModal .header .icon:first-child {
+    border-radius: 50%;
+    margin-right: 8px;
+    transform: translateY(-5px);
+}
+.contributionModal .header .icon:first-child img {
+    width: 30px;
+    height: 30px;
+}
+.contributionModal .header .icon:last-child {
+    border: 1px solid transparent;
+    border-radius: 50%;
+    padding: 10px;
+    margin-right: 8px;
+    transform: translate(70px, -11px);
+    align-self: flex-start;
+    transition: all .1s ease;
+}
+.contributionModal .header .icon:last-child:hover {
+    border-color: #2978ef;
+}
+.contributionModal .header .icon:last-child img {
+    width: 13px;
+    height: 13px;
+}
+
+.contributionModal .header h2 {
+    font-size: 1.5em;
+    color: #334;
+    padding: 0 0 5px 0;
+}
+.contributionModal p {
+    width: 100%;
+    font-size: .96em;
+    color: #666;
+    padding: 0 0 14px 3px;
+}
+
+.contributionModal .contribution-details {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1em;
+}
+
+.contributionModal .contribution-details .input-grp {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+}
+
+.contributionModal .contribution-details .input-grp  input, select {
+    width: 100%;
+    padding: 7px 10px;
+    background-color: #fff;
+    border-radius: 5px;
+    outline: none;
+    border: 1px solid rgba(139, 139, 139, 0.4);
+    font-size: .95em;
+    transition: all .2s ease;
+}
+
+.contributionModal .contribution-details .input-grp  input:focus, select:focus {
+    box-shadow: 0 0 5px #2978ef;
+    background-origin: #fff;
+    border-color: #2978ef;
+}
+
+.contributionModal .contribution-details .input-grp label {
+    margin: 0 0 5px 2px;
+    font-size: 1.1em;
+}
+
+
+.quick-amounts {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    width: 100%;
+}
+.quick-amounts button {
+    padding: 7px;
+    font-size: .90em;
+    border: 1px solid rgba(74, 74, 74, 0.4);
+    background-color: #fff;
+    color: #000;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all .1s ease;
+}
+
+.quick-amounts button.active {
+    background-color: #2978ef;
+    border-color: transparent;
+    color: #fff;
+}
+
+.quick-amounts button:hover {
+    background-color: #2978ef;
+    border-color: transparent;
+    color: #fff;
+}
+.quick-amounts button:active {
+    background-color: #134da4;
+    color: #fff;
+}
+
+.contributionModal .footer {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.contributionModal .footer button {
+    flex-grow: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    width: 50%;
+    cursor: pointer;
+    transition: all .1s ease;
+    font-size: .95em;
+}
+
+.contributionModal .footer button:first-child {
+    border: 1px solid transparent;
+    color: #000;
+    background-color: rgba(238, 195, 195, 0.7);
+}
+
+.contributionModal .footer button:first-child:hover {
+    border: 1px solid #ff433d;
+    color: #000;
+}
+
+.contributionModal .footer button:first-child:active {
+    border: 1px solid rgba(74, 74, 74, 0.4);
+    color: #000;
+}
+
+.contributionModal .footer button:last-child {
+    background-color: #2978ef;
+    color: #fff;
+}
+
+.contributionModal .footer button:last-child:hover {
+    background-color: #1864d5;
+    color: #fff;
+}
+.contributionModal .footer button:last-child:active {
+    background-color: #134da4;
+    color: #fff;
+}
+
+.overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(22, 22, 22, 0.6);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity .25s ease-out;
+    z-index: 999;
+}
+
+.overlay.show {
+    opacity: 1;
+    pointer-events: auto;
+} */

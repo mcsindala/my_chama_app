@@ -1,0 +1,239 @@
+* {
+    margin: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.contributionModal {
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1em 1em 1.3em 1em;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(35, 73, 130, .4);
+    z-index: 1000;
+    transform: scale(.85);
+    opacity: 0;
+    pointer-events: none;
+    transition: transform .25s ease-out, opacity .25s ease-out;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(.85);
+}
+
+.contributionModal.show {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.contributionModal .header {
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.contributionModal .header .icon {
+    display: grid;
+    align-content: center;
+    cursor: pointer;
+    transition: all .1s ease;
+    padding: 10px;
+    border-radius: 4px;
+    transition: all .1s ease;
+}
+
+.contributionModal .header .icon:first-child {
+    border-radius: 50%;
+    margin-right: 8px;
+    transform: translateY(-5px);
+}
+.contributionModal .header .icon:first-child img {
+    width: 30px;
+    height: 30px;
+}
+.contributionModal .header .icon:last-child {
+    border: 1px solid transparent;
+    border-radius: 50%;
+    padding: 10px;
+    margin-right: 8px;
+    transform: translate(70px, -11px);
+    align-self: flex-start;
+    transition: all .1s ease;
+}
+.contributionModal .header .icon:last-child:hover {
+    border-color: #2978ef;
+}
+.contributionModal .header .icon:last-child img {
+    width: 13px;
+    height: 13px;
+}
+
+.contributionModal .header h2 {
+    font-size: 1.5em;
+    color: #334;
+    padding: 0 0 5px 0;
+}
+.contributionModal p {
+    width: 100%;
+    font-size: .96em;
+    color: #666;
+    padding: 0 0 14px 3px;
+}
+
+.contributionModal .errorMsg {
+    width: 100%;
+    border: 1px solid red;
+    /* border: 1px solid tomato; */
+    color: rgb(255, 255, 255);
+    font-size: 1em;
+    padding: .8em;
+    text-align: center;
+    border-radius: 7px;
+    background-color: rgba(247, 109, 85, 0.6);
+    margin: 0 0 10px 0;
+    display: none;
+}
+
+.contributionModal .errorMsg p {
+    padding: 0;
+    color: #fff;
+}
+
+.contributionModal .contribution-details {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1em;
+}
+
+.contributionModal .contribution-details .input-grp {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+}
+
+.contributionModal .contribution-details .input-grp  input, select {
+    width: 100%;
+    padding: 7px 10px;
+    background-color: #fff;
+    border-radius: 5px;
+    outline: none;
+    border: 1px solid rgba(139, 139, 139, 0.4);
+    font-size: .95em;
+    transition: all .2s ease;
+}
+
+.contributionModal .contribution-details .input-grp  input:focus, select:focus {
+    box-shadow: 0 0 5px #2978ef;
+    background-origin: #fff;
+    border-color: #2978ef;
+}
+
+.contributionModal .contribution-details .input-grp label {
+    margin: 0 0 5px 2px;
+    font-size: 1.1em;
+}
+
+
+.quick-amounts {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    width: 100%;
+}
+.quick-amounts button {
+    padding: 7px;
+    font-size: .90em;
+    border: 1px solid rgba(74, 74, 74, 0.4);
+    background-color: #fff;
+    color: #000;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all .1s ease;
+}
+
+.quick-amounts button.active {
+    background-color: #2978ef;
+    border-color: transparent;
+    color: #fff;
+}
+
+.quick-amounts button:hover {
+    background-color: #2978ef;
+    border-color: transparent;
+    color: #fff;
+}
+.quick-amounts button:active {
+    background-color: #134da4;
+    color: #fff;
+}
+
+.contributionModal .footer {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.contributionModal .footer button {
+    flex-grow: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    width: 50%;
+    cursor: pointer;
+    transition: all .1s ease;
+    font-size: .95em;
+}
+
+.contributionModal .footer button:first-child {
+    border: 1px solid transparent;
+    color: #000;
+    background-color: rgba(238, 195, 195, 0.7);
+}
+
+.contributionModal .footer button:first-child:hover {
+    border: 1px solid #ff433d;
+    color: #000;
+}
+
+.contributionModal .footer button:first-child:active {
+    border: 1px solid rgba(74, 74, 74, 0.4);
+    color: #000;
+}
+
+.contributionModal .footer button:last-child {
+    background-color: #2978ef;
+    color: #fff;
+}
+
+.contributionModal .footer button:last-child:hover {
+    background-color: #1864d5;
+    color: #fff;
+}
+.contributionModal .footer button:last-child:active {
+    background-color: #134da4;
+    color: #fff;
+}
+
+.overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(22, 22, 22, 0.6);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity .25s ease-out;
+    z-index: 999;
+}
+
+.overlay.show {
+    opacity: 1;
+    pointer-events: auto;
+}

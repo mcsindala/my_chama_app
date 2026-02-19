@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    height: 100hv;
+    background-color: rgb(248, 248, 248);
+}
+
+.notifications {
+    padding: 2em 12em 2em 2em;
+    margin-left: 300px;
+}
+
+.notifications header {
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    margin-bottom: 2.5em;
+}
+
+.notifications header h1 {
+    font-size: 2em;
+    color: #444;
+    padding: 0 0 4px 0;
+}
+.notifications header p {
+    color: #555;
+    font-size: 1.2em;
+}
+
+header button {
+    padding: 8px 1em;
+    border: none;
+    border-radius: 8px;
+    background-color: #3f8afc;
+    color: #fff;
+    font-size: 17px;
+    transition: all .1s ease;
+    cursor: pointer;
+}
+header button:hover {
+    background-color: #1f68d5;
+}
+header button:active {
+    background-color: #104595;
+}
+
+.notification-box {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 8px;
+    padding: 12px;
+    border-radius: 10px;
+    background-color: #fff;
+    box-shadow: 0 0 5px #104595;
+}
+
+.notification-card {
+    background-color: rgb(228, 228, 228, .6);
+    backdrop-filter: blur(10px);
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 1em;
+    padding: 1em;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all .2s ease;
+}
+.notification-card:hover {
+    background-color: rgba(142, 171, 244, 0.3);
+}
+
+.notification-card .icon {
+    padding: 10px;
+    display: grid;
+    align-content: center;
+    background-color: rgba(55, 127, 227, 0.2);
+    border-radius: 12px;
+}
+.notification-card .icon img {
+    width: 30px;
+}
+
+.notification-card span {
+    font-size: .7em;
+    padding: 3px 10px;
+    border-radius: 50px;
+    background-color: rgba(74, 137, 233, .3);
+    transform: translateY(-15px);
+    color: #386ff1;
+}
+
+.notification-card h3 {
+    color: #444;
+    padding: 0 0 2px 0;
+}
+.notification-card p {
+    color: #555;
+    padding: 0 0 2px 0;
+}
+.notification-card p.time {
+    color: #666;
+} 

@@ -1,0 +1,172 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --background-color1: rgb(28, 52, 82);
+    --background-color2: rgb(56, 168, 233);
+}
+
+/* body {
+    width: 100%;
+    height: 100vh;
+    background-color: #f1f1f1f1;
+} */
+
+aside .sidebar {
+    background-color: var(--background-color1);
+    width: 280px;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+aside {
+    position: fixed;
+    transition: all .2s ease;
+}
+
+.sidebar .chama-logo {
+    width: 100%;
+    padding: 1.5em 1em .8em 1em;
+    display: flex;
+    align-items: center;
+    margin: 0 0 .8em 0;
+}
+
+.chama-logo .logo img {
+    width: 40px;
+    height: 40px;
+}
+.chama-logo .close-btn {
+    padding: .5em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: translateX(15px);
+    border-radius: 7px;
+    cursor: pointer;
+    transition: all .1s ease;
+}
+
+.chama-logo .close-btn:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+}
+
+.chama-logo .close-btn img {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+.chama-logo .text {
+    margin: 0 3em 0 0;
+    padding: 0 0 0 7px;
+}
+
+.chama-logo .text h1 {
+    font-size: 1.3em;
+    color: #fff;
+}
+.chama-logo .text p {
+    font-size: 1em;
+    color: #fff;
+}
+
+.sidebar ul {
+    width: 100%;
+    border-top: 1px solid rgb(192, 192, 192, .5);
+    padding: 1em;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.sidebar ul li {
+    list-style: none;
+    padding: .5em;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: all .2s ease;
+}
+
+
+.sidebar ul li:hover {
+    background-color: var(--background-color2);
+}
+
+.sidebar ul li .content {
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+ul li img {
+    width: 30px;
+    height: 30px;
+    margin: 0 15px 0 0;
+}
+
+ul li a {
+    text-decoration: none;
+    color: #f1f1f1f1;
+    font-size: 1.2em;
+}
+
+.user-id {
+    align-self: flex-end;
+    width: 100%;
+    height: fit-content;
+    padding: 1.2em;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 20px;
+    border-top: 1px solid rgb(192, 192, 192, .5);
+    transform: translateY(80px);
+}
+
+.user-id .content h2 {
+    color: #e0e0e0;
+    font-size: 1.2em;
+}
+
+.user-id .content p {
+    color: #c5c5c5;
+}
+
+.logout {
+    display: flex;
+    align-items: center;
+    gap: 1.2em;
+    text-align: center;
+    padding: 1em;
+    width: 100%;
+    border-radius: 8px;
+    cursor: pointer;
+    /* margin: 1.3em 0 0 0; */
+    transition: all .2s ease;
+}
+
+.logout:hover {
+    background-color: rgba(255, 63, 29, 0.2);
+}
+
+.logout .icon {
+    display: grid;
+    align-content: center;
+}
+
+.logout img {
+    width: 20px;
+    height: 20px;
+}
+
+.logout .text {
+    text-align: center;
+    font-size: 1.3em;
+    color: rgb(228, 64, 36);
+}

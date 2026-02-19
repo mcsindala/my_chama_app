@@ -1,0 +1,224 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    width: 100%;
+    background-color: rgb(248, 248, 248);
+}
+
+.contributions-page {
+    margin-left: 280px;
+    padding: 2em;
+}
+
+header {
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    padding: 0 7em 2em 0;
+}
+
+header h1 {
+    font-size: 2em;
+    color: #444;
+    padding-bottom: 10px;
+}
+header p {
+    font-size: 1.2em;
+    color: #666;
+}
+
+header button {
+    padding: 9px 15px 9px 9px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #5597f9;
+    border-radius: 8px;
+    border: none;
+    color: #fff;
+    font-size: calc(1.1em - 2px);
+    transition: all .1s ease;
+    cursor: pointer;
+}
+header button:hover {
+    background-color: #3374d5;
+}
+header button:active {
+    background-color: #194c99;
+}
+
+header button img {
+    width: 20px;
+    margin: 0 3px 0 0;
+}
+
+section.overview {
+    display: flex;
+    align-items: center;
+    gap: 1em;
+    padding: 1em 0;
+}
+
+.overview .card {
+    display: flex;
+    align-items: start;
+    gap: 3em;
+    padding: 1.2em;
+    background-color: #fff;
+    border-radius: 8px;
+    border: 1px solid rgb(203, 203, 203);
+    transition: all .2s ease;
+}
+.overview .card:hover {
+    box-shadow: 0 0 10px #195fc8;
+}
+
+.overview .card.pending {
+    background-color: rgba(247, 186, 184, 0.376);
+}
+
+.card h1 {
+    padding: 15px 0 0 0;
+    font-size: 1.5em;
+}
+.card p {
+    color: #555;
+    font-size: 1.2em;
+}
+
+.card .icon {
+    padding: 10px;
+    display: grid;
+    align-content: center;
+    border: 5px;
+    border-radius: 12px;
+}
+.card:nth-of-type(1) .icon {
+    background-color: rgba(3, 183, 3, 0.2);
+}
+.card:nth-of-type(2)  .icon {
+    background-color: rgba(124, 157, 237, 0.2);
+}
+.card:nth-of-type(3) .icon{
+    background-color: rgba(235, 172, 124, 0.2);
+}
+.card:nth-of-type(1) .icon img, .card:nth-of-type(2)  .icon img{
+    width: 25px;
+}
+.card:nth-of-type(3) .icon img {
+    width: 27px;
+}
+
+.search-bar {
+    border: 2px solid silver;
+    padding: 5px 0 5px 10px;
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    border-radius: 8px;
+    width: 400px;
+    transition: all .1s ease;
+    margin: 1em 0 0 0;
+}
+.search-bar:hover {
+    border-color: #5795f4;
+}
+
+.search-bar img {
+    width: 20px;
+}
+
+.search-bar input {
+    outline: none;
+    height: 100%;
+    width: 100%;
+    padding: 4px 8px;
+    border: none;
+    background-color: transparent;
+    border-radius: 8px;
+    font-size: 17px;
+}
+
+table, th, td {
+    border-collapse: collapse;
+} 
+
+.contributions {
+    border-radius: 10px;
+    margin: 1.5em 0 0 0;
+    width: fit-content;
+    padding: 2em;
+    background-color: #fff;
+    box-shadow: 0 0 5px #194c99;
+}
+
+thead th {
+    padding: 1em 3em 1em 0;
+    text-align: start;
+    border-bottom: 2px solid silver;
+    color: #666;
+    font-size: 1em;
+    font-weight: 800;
+}
+
+tbody tr {
+    border-bottom: 1px solid silver;
+    padding-top: 1.5em;
+}
+
+table td {
+    padding: 1em 3em .7em 0;
+    text-align: center;
+}
+
+tbody td.member {
+    display: flex;
+    align-items: center;
+    gap: .7em;
+}
+
+td.member img {
+    width: 25px;
+}
+
+td.method {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+td.method img {
+    width: 25px;
+}
+
+td.status {
+    text-align: center;
+}
+
+td.status img {
+    width: 15px;
+    margin: 0 3px 0 0;
+    transform: translateY(2px);
+}
+
+thead th:nth-last-child(1), tbody td:nth-last-child(1) {
+    padding-right: 0;
+}
+
+td.code, td.date {
+    color: #666;
+}
+
+td.amount {
+    color: rgb(54, 163, 37);
+    font-weight: 700;
+}
+
+
+
+
